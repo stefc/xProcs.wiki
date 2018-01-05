@@ -1,9 +1,9 @@
-Welcome to the xProcs wiki!
+## Welcome to xProcs
 
 
 Here the areas the library covers at the moment 
 
-Integer Function's 
+* [Integer Functions](https://github.com/stefc/xProcs/wiki/Integer-Functions) 
 
 String Function's 
 
